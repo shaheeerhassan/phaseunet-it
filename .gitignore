@@ -1,0 +1,39 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+*.egg-info/
+.env
+
+# ---------- Jupyter / Colab ----------
+.ipynb_checkpoints/
+sample_data/
+drive/
+
+# ---------- Gradio ----------
+.gradio/
+flagged/
+
+# ---------- Dataset (too large for GitHub; download from INGV) ----------
+data/
+metadata/
+splits/
+*.hdf5
+*.h5
+*.tar.bz2
+*.tar.gz
+*.zip
+
+# ---------- Model checkpoints ----------
+# Ignore all checkpoints except the final model used by the demo
+*.pth
+*.pt
+!best_model_v2.pth
+
+# ---------- IDE / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
